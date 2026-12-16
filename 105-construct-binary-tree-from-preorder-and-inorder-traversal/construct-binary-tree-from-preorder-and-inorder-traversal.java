@@ -14,7 +14,7 @@
  * }
  */
 class Solution {
-    static int preindex = 0;
+    static int preindex;
 
     public static int search(int[] inorder, int val, int left, int right){
         for(int i=left; i<=right; i++){
